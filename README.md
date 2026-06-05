@@ -6,7 +6,7 @@ Inspired by [@vec0zy](https://x.com/vec0zy)
 
 ---
 
-![Vega — 3D Knowledge Graph](https://raw.githubusercontent.com/placeholder/vega/main/public/preview.png)
+![Vega — 3D Knowledge Graph](https://raw.githubusercontent.com/iabheejit/vega/main/public/preview.png)
 
 ## Features
 
